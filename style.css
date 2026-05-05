@@ -1,0 +1,67 @@
+.container{
+  display: flex;
+  flex-direction: column;
+  background-color: rgb(226, 183, 66);
+  justify-content: center;
+  align-items: center;
+  max-width: 50%;
+  margin: auto;
+  color:white;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  border-radius: 5px;
+  padding:12px;
+  box-shadow: 3px 3px 10px rgba(0,0,0,0.2);
+  row-gap: 15px;
+  transition: background-color 0.3s;
+  text-align: center;
+}
+.timer{
+  display: flex;
+  flex-direction: column;
+  align-items:center;
+  justify-content: center;
+  border: 2px solid #fff;
+  padding:24px;
+  border-radius: 50%;
+}
+.controls button{
+  background-color: transparent;
+  border: 2px solid #fff;
+  border-radius: 5px;
+  color:white;
+  font-size: 18px;
+  padding: 12px 24px;
+  cursor: pointer;
+  transition:background-color 0.3s;
+}
+.controls button:hover{
+  background-color: rgb(172, 171, 171);
+}
+.controls button:disabled{
+  opacity: 0.5;
+  transition: none;
+  cursor: not-allowed;
+}
+.relax{
+  background-color: rgb(71, 119, 223);
+}
+.options{
+  text-align: center;
+  padding: 12px;
+}
+.option{
+  background-color: rgb(96, 127, 194);
+  color: black;
+  font-weight: bold;
+  font-size: 18px;
+  padding: 12px;
+  border: none;
+  background-color: transparent;
+  border: 2px solid grey;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.choiced{
+  background-color: rgb(189, 185, 185);
+}
